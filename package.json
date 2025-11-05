@@ -1,0 +1,13 @@
+{
+  "name": "gerenciador",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "echo 'no build script'",
+    "ionic:serve": "live-server ./ --port=8100 --entry-file=index.html"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {}
+}

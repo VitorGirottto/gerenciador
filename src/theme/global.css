@@ -1,0 +1,255 @@
+/* 
+  Estilos globais - Tema cartoon moderno
+*/
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+ion-app {
+  background: #0d0d0d;
+}
+
+/* Header customizado */
+ion-header {
+  box-shadow: 0 2px 10px rgba(0, 191, 255, 0.2);
+}
+
+ion-toolbar {
+  --background: #1a1a1a;
+  --color: #00bfff;
+  --border-width: 0;
+}
+
+ion-title {
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-shadow: 0 0 10px rgba(0, 191, 255, 0.5);
+}
+
+/* Botões estilizados */
+ion-button {
+  --border-radius: 12px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0.5px;
+}
+
+ion-button.primary-btn {
+  --background: linear-gradient(135deg, #00bfff 0%, #0099cc 100%);
+  --box-shadow: 0 4px 15px rgba(0, 191, 255, 0.4);
+  transition: transform 0.2s ease;
+}
+
+ion-button.primary-btn:hover {
+  transform: translateY(-2px);
+  --box-shadow: 0 6px 20px rgba(0, 191, 255, 0.6);
+}
+
+/* FAB Button */
+ion-fab-button {
+  --background: linear-gradient(135deg, #00bfff 0%, #0099cc 100%);
+  --box-shadow: 0 4px 20px rgba(0, 191, 255, 0.5);
+  --border-radius: 50%;
+}
+
+ion-fab-button:hover {
+  --box-shadow: 0 6px 25px rgba(0, 191, 255, 0.7);
+}
+
+/* Cards de tarefa */
+.task-card {
+  background: #1a1a1a;
+  border-radius: var(--border-radius);
+  margin: 12px 16px;
+  padding: 16px;
+  box-shadow: var(--card-shadow);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.task-card:hover {
+  border-color: #00bfff;
+  box-shadow: var(--card-glow);
+  transform: translateY(-2px);
+}
+
+.task-card.completed {
+  opacity: 0.6;
+  border-color: #2ed573;
+}
+
+.task-card.completed .task-title {
+  text-decoration: line-through;
+  color: #666;
+}
+
+/* Badges de prioridade */
+.priority-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.priority-high {
+  background: var(--priority-high);
+  color: white;
+  box-shadow: 0 2px 8px rgba(255, 71, 87, 0.4);
+}
+
+.priority-medium {
+  background: var(--priority-medium);
+  color: white;
+  box-shadow: 0 2px 8px rgba(255, 165, 2, 0.4);
+}
+
+.priority-low {
+  background: var(--priority-low);
+  color: white;
+  box-shadow: 0 2px 8px rgba(46, 213, 115, 0.4);
+}
+
+/* Badges de categoria */
+.category-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.category-work {
+  background: var(--category-work);
+  color: white;
+}
+
+.category-study {
+  background: var(--category-study);
+  color: white;
+}
+
+.category-personal {
+  background: var(--category-personal);
+  color: white;
+}
+
+.category-other {
+  background: var(--category-other);
+  color: white;
+}
+
+/* Searchbar customizada */
+ion-searchbar {
+  --background: #1a1a1a;
+  --color: white;
+  --placeholder-color: #666;
+  --icon-color: #00bfff;
+  --border-radius: 12px;
+  --box-shadow: 0 2px 8px rgba(0, 191, 255, 0.1);
+  padding: 8px 16px;
+}
+
+/* Input fields */
+ion-input,
+ion-textarea {
+  --background: #1a1a1a;
+  --color: white;
+  --placeholder-color: #666;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  border-radius: 12px;
+  border: 2px solid #333;
+  transition: border-color 0.3s ease;
+}
+
+ion-input:focus,
+ion-textarea:focus {
+  border-color: #00bfff;
+  box-shadow: 0 0 10px rgba(0, 191, 255, 0.3);
+}
+
+/* Select customizado */
+ion-select {
+  --background: #1a1a1a;
+  --color: white;
+  --placeholder-color: #666;
+  border-radius: 12px;
+  border: 2px solid #333;
+  padding: 12px 16px;
+}
+
+/* Lista vazia */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.empty-state ion-icon {
+  font-size: 80px;
+  color: #00bfff;
+  opacity: 0.5;
+  margin-bottom: 20px;
+}
+
+.empty-state h2 {
+  color: #00bfff;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Animações */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.task-card {
+  animation: slideIn 0.3s ease;
+}
+
+/* Checkbox customizado */
+ion-checkbox {
+  --size: 24px;
+  --checkbox-background-checked: #00bfff;
+  --border-color: #00bfff;
+  --border-color-checked: #00bfff;
+  --checkmark-color: #0d0d0d;
+}
+
+/* Modal */
+ion-modal {
+  --background: #1a1a1a;
+  --border-radius: 20px;
+}
+
+/* Botões de filtro */
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+  padding: 16px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  flex: 1;
+  min-width: 100px;
+  --border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+.filter-btn.active {
+  --background: #00bfff;
+  --color: #0d0d0d;
+}

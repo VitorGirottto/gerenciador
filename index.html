@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Gerenciador de Tarefas Inteligente</title>
+  
+  <!-- Ionic CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css"/>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="src/theme/variables.css">
+  <link rel="stylesheet" href="src/theme/global.css">
+</head>
+<body>
+  <ion-app>
+    <ion-router use-hash="false">
+      <ion-route url="/" component="page-home"></ion-route>
+      <ion-route url="/add" component="page-add-task"></ion-route>
+      <ion-route url="/edit/:id" component="page-edit-task"></ion-route>
+    </ion-router>
+    <ion-nav></ion-nav>
+  </ion-app>
+
+  <!-- Ionic JS -->
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+  <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+  
+  <!-- App Scripts -->
+  <script type="module" src="src/services/storage.service.js"></script>
+  <script type="module" src="src/components/task-item.component.js"></script>
+  <script type="module" src="src/components/filter-modal.component.js"></script>
+  <script type="module" src="src/pages/home.page.js"></script>
+  <script type="module" src="src/pages/add-task.page.js"></script>
+  <script type="module" src="src/pages/edit-task.page.js"></script>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

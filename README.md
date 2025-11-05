@@ -3,6 +3,7 @@
 Um aplicativo moderno de gerenciamento de tarefas (To-Do List) desenvolvido com **Ionic Framework 7**, **JavaScript (ES6+)** e **Capacitor 5**. Focado em simplicidade, desempenho e um design moderno de **cartoon tecnológico** (Azul Neon `#00BFFF` e Preto Fosco `#0D0D0D`).
 
 ---
+![Capa do projeto](face.png)
 
 ## ✨ Funcionalidades
 
